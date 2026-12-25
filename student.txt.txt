@@ -1,0 +1,4 @@
+student Managemnt system
+Name: DivY
+USN: 4GW25CSO28
+Department: CSE
