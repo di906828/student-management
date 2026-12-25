@@ -1,1 +1,1 @@
-# student-management
+# student-management Maintained by CSE Students
